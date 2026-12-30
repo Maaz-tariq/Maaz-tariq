@@ -15,7 +15,7 @@
 
 ## 🚀 About Me
 
-<img align="right" width="350" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Animated developer coding" />
+<img align="right" width="260" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Animated developer coding" />
 
 - 🎓 **B.Tech CSE**, United University, Prayagraj (2023 – 2027)
 - 💼 **Former Frontend Developer Intern** at Calanjiyam Consultancy and Technologies (Jun – Aug 2025)
